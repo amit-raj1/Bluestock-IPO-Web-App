@@ -1,0 +1,178 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #001f3f; /* Dark blue background */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky; /* Make navbar sticky */
+    top: 0;
+    width: 100%;
+    height: 75px;
+    z-index: 1000; /* Ensure it's on top */
+  }
+  
+  .product {
+    color: white; /* White text for product link */
+    text-decoration: none;
+    background-color: transparent;
+    margin-top: -5px;
+  }
+ 
+  .navbar-left {
+    display: flex;
+    align-items: center;
+  }
+  
+  .brand {
+    font-weight: bold;
+    font-size: 24px; /* Increased font size */
+    color: #ffffff; /* White text */
+    text-decoration: none;
+    margin-left: 10px; /* Add some space between logo and brand name */
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px; /* Increased gap */
+  }
+  
+  .nav-links li {
+    display: inline;
+  }
+
+  .nav-links a:hover {
+    color: #f0a500; /* Gold color on hover */
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #ffffff; /* White text */
+    font-size: 16px; /* Slightly larger font */
+    display: flex;
+    transition: color 0.3s; /* Smooth color transition */
+  }
+  
+  .badge {
+    background-color: #f0a500; /* Gold badge */
+    color: #001f3f; /* Dark blue text */
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+  
+  .navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Increased gap */
+  }
+  
+  .signin {
+    color: #ffffff; /* White text */
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+  }
+
+  .signin:hover {
+    color: #f0a500; /* Gold on hover */
+  }
+  
+  .signup-btn {
+    background-color: #f0a500; /* Gold background */
+    color: #001f3f; /* Dark blue text */
+    padding: 10px 15px; /* Larger padding */
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .signup-btn:hover {
+    background-color: #ffffff; /* White background on hover */
+    color: #001f3f;
+  }
+
+  .signup-btn1 {
+    color: #001f3f; /* Dark blue text */
+    text-decoration: none;
+  }
+  
+  .menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    color: #ffffff; /* White icon */
+    margin-right: 10px;
+  }
+
+  .menu-icon:hover {
+    color: #f0a500; /* Gold on hover */
+  }
+
+  .logo {
+    width: 60px; /* Increased logo size */
+    height: auto; /* Maintain aspect ratio */
+    margin-left: 10px;
+  }
+
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #001f3f; /* Dark blue background */
+    border: 1px solid #f0a500; /* Gold border */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 150px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px; /* Rounded corners */
+  }
+  
+  .dropdown-menu li {
+    padding: 10px;
+    list-style: none;
+  }
+  
+  .dropdown-menu li a {
+    text-decoration: none;
+    color: #ffffff; /* White text */
+    display: block;
+  }
+  
+  .dropdown-menu li:hover {
+    background-color: #003366; /* Slightly lighter blue on hover */
+  }
+  
+  
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      background: rgb(185, 185, 185);
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+  
+    .nav-links.open {
+      display: flex;
+    }
+  
+    .menu-icon {
+      display: block;
+    }
+  }
